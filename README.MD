@@ -4,7 +4,10 @@
 
 **A modern, responsive online shopping interface designed to deliver a seamless and intuitive digital shopping experience.**
 
-*Engineered by Murodov Narimonjon Muxtorovich*
+🌐 **Live Website:** [Visit Online Shop](https://narimonjonmurodov.github.io/online-shop-front-end/)
+
+📂 **Repository:** [GitHub — online-shop-front-end](https://github.com/narimonjonmurodov/online-shop-front-end)
+
 
 ![Platform](https://img.shields.io/badge/PLATFORM-WEB_APPLICATION-111827?style=for-the-badge)
 ![DOMAIN](https://img.shields.io/badge/DOMAIN-E--COMMERCE_%26_ONLINE_SHOPPING-0284C7?style=for-the-badge)
@@ -14,12 +17,6 @@
 [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Visit_Website-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://narimonjonmurodov.github.io/online-shop-front-end/)
 
 </div>
-
----
-
-🌐 **Live Website:** [Visit Online Shop](https://narimonjonmurodov.github.io/online-shop-front-end/)
-
-📂 **Repository:** [GitHub — online-shop-front-end](https://github.com/narimonjonmurodov/online-shop-front-end)
 
 ---
 
